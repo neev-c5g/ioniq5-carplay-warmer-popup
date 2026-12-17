@@ -1,3 +1,6 @@
+> **이 프로젝트는 [New Generation Theme for 5W](https://github.com/neev-c5g/new-gen-theme-for-5w)로 통합되었습니다.**
+> CarPlay WARMER 팝업 기능은 이제 테마·분할 위젯과 하나의 모드(New Generation Theme)로 배포됩니다. 새 설치와 업데이트는 위 저장소의 [릴리스](https://github.com/neev-c5g/new-gen-theme-for-5w/releases/latest)를 이용해 주세요. New Generation Theme을 설치할 때는 이 모드를 먼저 지워야 서로 겹치지 않습니다. 설치 전에 [웹 시뮬레이터](https://neev-c5g.github.io/new-gen-theme-for-5w/)에서 화면을 눌러 볼 수 있습니다. 이 저장소는 더 이상 업데이트하지 않습니다.
+
 # CarPlay WARMER Popup · by blackr
 
 CarPlay 사용 중 WARMER 버튼을 누르면 CarPlay 화면 위에서 열선과 통풍을 조절할 수 있는 아이오닉 5용 패키지입니다. 차량의 라이트·다크 테마에 맞춰 표시하며, WARMER 버튼을 다시 누르거나 다른 화면으로 이동하면 창이 닫힙니다.
