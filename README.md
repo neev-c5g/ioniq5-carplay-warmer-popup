@@ -18,4 +18,4 @@ CarPlay 사용 중 WARMER 버튼을 누르면 CarPlay 화면 위에서 열선과
 
 삭제할 때는 HMG-API에서 관련 모드를 삭제하고 Apply changes를 적용한 뒤 NEMESIS의 My Packages에서 해당 패키지를 삭제합니다. NEMESIS와 HMG-API 자체는 유지하세요.
 
-소스는 `warmer-source`, USB 설치 스크립트는 `usb-installer`에 있습니다. 릴리스 ZIP 안의 `SOURCE.zip`에도 대응 소스가 포함됩니다. 빌드 환경과 서명에 관한 내용은 [빌드 안내](warmer-source/BUILDING.md)를 확인하세요. HMG-API와 Android 시스템 구성요소는 각 프로젝트와 제공자의 조건을 따릅니다.
+소스는 `warmer-source`, USB 설치 스크립트는 `usb-installer`에 있습니다. 릴리스 ZIP 안의 `SOURCE.zip`에도 대응 소스가 포함됩니다. HMG-API와 Android 시스템 구성요소는 각 프로젝트와 제공자의 조건을 따릅니다.

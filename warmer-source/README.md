@@ -8,4 +8,4 @@
 
 차량 상태 읽기와 버튼 명령은 제한된 단일 워커에서 처리합니다. 새 상태가 아직 준비되지 않거나 조회가 지연되면 이전 화면을 잠시 표시하되 조작은 막습니다. 핸들 DOWN 실행 중 창을 닫으면 같은 워커가 DOWN 반환 이후 UP을 한 번 시도합니다. 프로세스 종료나 Binder 무한 대기 시 UP 전달은 보장되지 않습니다. 순정 팝업 복구는 독립된 제한 시간의 안전 상태 조회가 성공하면 한 번 시도하며, 그 조회가 멈추거나 안전 조건이 불명인 경우 강행하지 않습니다.
 
-`python3 test.py`, `python3 test_map.py`, `python3 test_async_overlay.py`, `python3 installer/test_prepare.py`는 로컬 모의 시험입니다. `python3 build.py`는 주요 시험 실행 후 Android API 19 대상 payload를 컴파일·서명하고 서명을 확인합니다. 차량 접속은 하지 않습니다. 별도 설치기와 ★ 설정 패키지의 맵 소유권 처리 및 차내 설치·삭제는 별도로 검증해야 하며, 이 디렉터리의 signed payload만 차량에 직접 복사하지 마세요. `build/research-author.key`는 로컬 서명 키이므로 배포 파일에 넣지 않습니다.
+`python3 test.py`, `python3 test_map.py`, `python3 test_async_overlay.py`, `python3 installer/test_prepare.py`는 로컬 모의 시험입니다. 차량 접속은 하지 않습니다. 별도 설치기와 ★ 설정 패키지의 맵 소유권 처리 및 차내 설치·삭제는 별도로 검증해야 하며, 이 디렉터리의 signed payload만 차량에 직접 복사하지 마세요. `build/research-author.key`는 로컬 서명 키이므로 배포 파일에 넣지 않습니다.
